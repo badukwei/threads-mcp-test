@@ -54,6 +54,8 @@ Project docs live under [docs/README.md](./docs/README.md).
 
 If you are changing project behavior, architecture, workflow, or verification rules, read the docs index first instead of relying on this README alone.
 
+For the high-level project progression, start with [docs/project-roadmap.md](./docs/project-roadmap.md).
+
 ## Setup
 
 ```bash
