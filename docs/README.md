@@ -9,16 +9,18 @@ This file is the entry point for the project's documentation system.
 ### Read first
 
 1. [project-roadmap.md](./project-roadmap.md)
-2. [project-spec.md](./project-spec.md)
-3. [agent-rules.md](./agent-rules.md)
-4. [development-workflow.md](./development-workflow.md)
-5. [architecture.md](./architecture.md)
-6. [testing-and-release.md](./testing-and-release.md)
-7. [documentation-policy.md](./documentation-policy.md)
+2. [decisions.md](./decisions.md)
+3. [project-spec.md](./project-spec.md)
+4. [agent-rules.md](./agent-rules.md)
+5. [development-workflow.md](./development-workflow.md)
+6. [architecture.md](./architecture.md)
+7. [testing-and-release.md](./testing-and-release.md)
+8. [documentation-policy.md](./documentation-policy.md)
 
 ### Current long-term docs
 
 - [project-roadmap.md](./project-roadmap.md)
+- [decisions.md](./decisions.md)
 - [project-spec.md](./project-spec.md)
 - [agent-rules.md](./agent-rules.md)
 - [development-workflow.md](./development-workflow.md)
@@ -29,22 +31,24 @@ This file is the entry point for the project's documentation system.
 ## Reading order for AI / agents
 
 1. [project-roadmap.md](./project-roadmap.md)
-2. [agent-rules.md](./agent-rules.md)
-3. [project-spec.md](./project-spec.md)
-4. [development-workflow.md](./development-workflow.md)
-5. [architecture.md](./architecture.md)
-6. [testing-and-release.md](./testing-and-release.md)
-7. [documentation-policy.md](./documentation-policy.md)
+2. [decisions.md](./decisions.md)
+3. [agent-rules.md](./agent-rules.md)
+4. [project-spec.md](./project-spec.md)
+5. [development-workflow.md](./development-workflow.md)
+6. [architecture.md](./architecture.md)
+7. [testing-and-release.md](./testing-and-release.md)
+8. [documentation-policy.md](./documentation-policy.md)
 
 ## Reading order for human maintainers
 
 1. [project-roadmap.md](./project-roadmap.md)
-2. [project-spec.md](./project-spec.md)
-3. [development-workflow.md](./development-workflow.md)
-4. [architecture.md](./architecture.md)
-5. [testing-and-release.md](./testing-and-release.md)
-6. [agent-rules.md](./agent-rules.md)
-7. [documentation-policy.md](./documentation-policy.md)
+2. [decisions.md](./decisions.md)
+3. [project-spec.md](./project-spec.md)
+4. [development-workflow.md](./development-workflow.md)
+5. [architecture.md](./architecture.md)
+6. [testing-and-release.md](./testing-and-release.md)
+7. [agent-rules.md](./agent-rules.md)
+8. [documentation-policy.md](./documentation-policy.md)
 
 ## Operational docs
 
